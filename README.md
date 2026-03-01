@@ -10,4 +10,4 @@ i'm a guy who develops in his free time, what else is there to say?
 i'm working on projects like **minecraft: story mode season 3 (fanmade)**, **chroma**, and more.  
 follow me along my journeys! 💜
 
-## 👋 goodhye!
+## 👋 goodbye!
